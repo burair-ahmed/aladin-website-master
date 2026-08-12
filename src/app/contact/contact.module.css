@@ -1,0 +1,137 @@
+.page {
+  background: #f3eadb;
+}
+
+.section {
+  padding: clamp(4.25rem, 7vw, 7rem) 0;
+}
+
+.paper {
+  background: #fffaf0;
+}
+
+.contactCards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2.75rem;
+}
+
+.contactCard {
+  min-height: 14rem;
+  padding: clamp(1.35rem, 2.8vw, 2rem);
+  border: 1px solid rgba(75, 51, 37, 0.17);
+  background: #f6ecdc;
+}
+
+.cardIndex {
+  display: block;
+  margin-bottom: 1.6rem;
+  color: #a35f35;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+.contactCard h3 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.5rem, 2.3vw, 1.9rem);
+  line-height: 1.1;
+}
+
+.contactCard p {
+  margin: 0;
+  color: #5f4b3e;
+  line-height: 1.72;
+}
+
+.enquiryGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  gap: clamp(2rem, 6vw, 6rem);
+  align-items: start;
+}
+
+.enquiryCopy {
+  max-width: 41rem;
+}
+
+.enquiryCopy > p {
+  font-size: 1.04rem;
+  line-height: 1.75;
+}
+
+.page :global(.form) {
+  width: 100%;
+  gap: 1.15rem;
+  padding: clamp(1.4rem, 3vw, 2.4rem);
+}
+
+.page :global(.field label) {
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.page :global(.field input),
+.page :global(.field select),
+.page :global(.field textarea) {
+  min-height: 54px;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.page :global(.field textarea) {
+  min-height: 170px;
+}
+
+.page :global(.checkbox) {
+  font-size: 0.94rem;
+  line-height: 1.55;
+}
+
+.businessBand {
+  background:
+    radial-gradient(circle at 12% 16%, rgba(187, 138, 76, 0.17), transparent 24rem),
+    #2b1f19;
+  color: #fff7e8;
+}
+
+.businessBand :global(.lede) {
+  color: #ddcebb;
+}
+
+.businessGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2rem;
+  align-items: end;
+}
+
+@media (max-width: 900px) {
+  .contactCards {
+    grid-template-columns: 1fr;
+  }
+
+  .contactCard {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 759px) {
+  .page :global(.hero-small .display) {
+    font-size: clamp(2.65rem, 12vw, 3.75rem);
+  }
+
+  .enquiryGrid,
+  .businessGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 4rem 0;
+  }
+
+  .page :global(.form-grid) {
+    grid-template-columns: 1fr;
+  }
+}

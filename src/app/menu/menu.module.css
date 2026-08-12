@@ -1,0 +1,137 @@
+.page {
+  background: #f5eddf;
+}
+
+.menuGroups {
+  background: #f5eddf;
+}
+
+.certificationRow {
+  padding: 1.25rem 0;
+  border-bottom: 1px solid rgba(55, 37, 28, 0.16);
+  background: #fffaf0;
+}
+
+.menuSection {
+  scroll-margin-top: 10.5rem;
+  padding: clamp(4rem, 6vw, 6rem) 0;
+  border-bottom: 1px solid rgba(55, 37, 28, 0.16);
+}
+
+.paper {
+  background: #fffaf0;
+}
+
+.groupGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(2rem, 7vw, 7rem);
+  align-items: start;
+}
+
+.dishList {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.groupContent {
+  min-width: 0;
+}
+
+.photoGallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.7rem, 1.4vw, 1.1rem);
+  margin-top: 2rem;
+}
+
+.dishPhoto {
+  min-width: 0;
+  margin: 0;
+}
+
+.photoFrame {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border: 1px solid rgba(55, 37, 28, 0.2);
+  background: #e8dece;
+}
+
+.photoFrame::after {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(255, 250, 240, 0.34);
+  content: "";
+  pointer-events: none;
+}
+
+.photoFrame img {
+  object-fit: cover;
+  transition: transform 420ms ease;
+}
+
+.dishPhoto figcaption {
+  padding-top: 0.7rem;
+  color: #6b4938;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .dishPhoto:hover .photoFrame img {
+    transform: scale(1.025);
+  }
+}
+
+.dishList li {
+  min-height: 4.2rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid rgba(55, 37, 28, 0.18);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.15rem, 1.8vw, 1.42rem);
+  line-height: 1.35;
+}
+
+.disclaimer {
+  padding: 2.5rem 0 4.5rem;
+  background: #fffaf0;
+}
+
+@media (max-width: 767px) {
+  .page :global(.hero-small .display) {
+    font-size: clamp(2.75rem, 12vw, 3.9rem);
+  }
+
+  .groupGrid,
+  .dishList {
+    grid-template-columns: 1fr;
+  }
+
+  .photoGallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 1.5rem;
+  }
+
+  .dishPhoto:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  .menuSection {
+    scroll-margin-top: 8rem;
+    padding: 3.75rem 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photoFrame img {
+    transition: none;
+  }
+}

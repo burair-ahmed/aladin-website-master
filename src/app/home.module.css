@@ -1,0 +1,272 @@
+.homePage {
+  overflow: clip;
+}
+
+.homeHeroMedia {
+  position: absolute;
+  inset: 0;
+}
+
+.heroDepth {
+  position: absolute;
+  inset: -2%;
+  transform-origin: center;
+}
+
+.heroAmbientGlow {
+  position: absolute;
+  right: -6%;
+  bottom: -18%;
+  z-index: 1;
+  width: min(58vw, 850px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, rgba(218, 148, 70, .28) 0%, rgba(177, 93, 42, .13) 34%, transparent 68%);
+  mix-blend-mode: screen;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.homeSection {
+  position: relative;
+}
+
+.revealMediaShell {
+  min-width: 0;
+}
+
+.foodsSection {
+  background:
+    radial-gradient(circle at 76% 30%, rgba(187, 138, 76, .17), transparent 24rem),
+    #2b1e18;
+}
+
+.foodsProductPanel {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 390px;
+  padding: 2rem;
+  border: 1px solid rgba(255, 248, 237, .22);
+  background:
+    radial-gradient(circle at 50% 36%, rgba(221, 158, 82, .25), transparent 58%),
+    linear-gradient(180deg, #f7eee0, #e5d0b3);
+  color: #39261c;
+  box-shadow: 0 22px 60px rgba(0, 0, 0, .25);
+}
+
+.foodsProductPanel img {
+  position: absolute;
+  bottom: 7%;
+  z-index: 2;
+  display: block;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 8px rgba(52, 30, 18, .16));
+}
+
+.foodsProductShelf {
+  position: absolute;
+  right: 8%;
+  bottom: 7%;
+  left: 8%;
+  height: 1rem;
+  border-radius: 50%;
+  background: rgba(56, 34, 22, .25);
+  box-shadow: 0 15px 28px rgba(40, 23, 14, .2);
+  filter: blur(1px);
+}
+
+.foodsProduct1 {
+  left: 8%;
+  width: min(26%, 158px);
+  transform: rotate(-1.25deg);
+}
+
+.foodsProduct2 {
+  left: 33%;
+  z-index: 3 !important;
+  width: min(34%, 206px);
+}
+
+.foodsProduct3 {
+  right: 7%;
+  width: min(25%, 152px);
+  transform: rotate(1.25deg);
+}
+
+.promiseStrip {
+  background: var(--paper);
+}
+
+.certificationRow {
+  padding: 1.25rem 0;
+  border-top: 1px solid rgba(55, 37, 28, .12);
+  border-bottom: 1px solid rgba(55, 37, 28, .14);
+  background: #fffaf0;
+}
+
+.promiseItem {
+  padding: 2.55rem 2.2rem;
+}
+
+.promiseItem :global(h3) {
+  margin-bottom: .75rem;
+  font-size: 1.42rem;
+}
+
+.promiseItem :global(p) {
+  font-size: .98rem;
+  line-height: 1.62;
+}
+
+.franchiseCrop {
+  min-height: 500px;
+}
+
+.storyCrop {
+  min-height: 460px;
+}
+
+.storyCrop :global(img) {
+  object-fit: cover;
+  object-position: left center;
+}
+
+.franchiseCrop :global(img) {
+  object-fit: cover;
+  object-position: 72% center;
+}
+
+.homePage :global(.button) {
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(24, 15, 10, .14);
+  transition:
+    transform .28s cubic-bezier(.22, 1, .36, 1),
+    box-shadow .28s ease,
+    background-color .28s ease,
+    border-color .28s ease,
+    color .28s ease;
+}
+
+.homePage :global(.button)::after {
+  position: absolute;
+  inset: -2px;
+  content: "";
+  pointer-events: none;
+  opacity: 0;
+  transform: translateX(-115%);
+  background: linear-gradient(105deg, transparent 28%, rgba(255, 255, 255, .2) 48%, transparent 68%);
+  transition: transform .55s cubic-bezier(.22, 1, .36, 1), opacity .28s ease;
+}
+
+.homePage :global(.button:hover) {
+  transform: translateY(-3px) scale(1.012);
+  box-shadow: 0 14px 30px rgba(24, 15, 10, .2);
+}
+
+.homePage :global(.button:hover)::after {
+  opacity: 1;
+  transform: translateX(115%);
+}
+
+.homePage :global(.button:active) {
+  transform: translateY(0) scale(.988);
+  box-shadow: 0 5px 14px rgba(24, 15, 10, .16);
+}
+
+.homePage :global([data-home-dish-card]) {
+  will-change: transform, opacity, clip-path;
+  transition: border-color .32s ease, box-shadow .32s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .homePage :global([data-home-dish-card]:hover) {
+    border-color: rgba(163, 95, 53, .42);
+    box-shadow: 0 22px 46px rgba(43, 28, 19, .15);
+  }
+}
+
+@media (max-width: 640px) {
+  .homeSection {
+    padding-block: 3.9rem;
+  }
+
+  .mobileHeadingAdjusted :global(.heading) {
+    font-size: clamp(2rem, 10vw, 3.15rem);
+  }
+
+  .promiseItem {
+    padding: 1.7rem 1rem;
+  }
+
+  .promiseItem :global(h3) {
+    font-size: 1.28rem;
+  }
+
+  .promiseItem :global(p) {
+    font-size: .96rem;
+  }
+
+  .franchiseCrop {
+    min-height: 390px;
+  }
+
+  .storyCrop {
+    min-height: 360px;
+  }
+
+  .foodsProductPanel {
+    min-height: 320px;
+  }
+
+  .foodsProduct1 {
+    left: 4%;
+    width: 29%;
+  }
+
+  .foodsProduct2 {
+    left: 31%;
+    width: 38%;
+  }
+
+  .foodsProduct3 {
+    right: 3%;
+    width: 28%;
+  }
+
+  .storyCrop :global(img) {
+    object-position: left center;
+  }
+
+  .franchiseCrop :global(img) {
+    object-position: 74% center;
+  }
+
+  .homePage :global(.cta) {
+    padding-block: 3.6rem;
+  }
+
+  .heroAmbientGlow {
+    right: -28%;
+    bottom: 20%;
+    width: 88vw;
+    opacity: .42;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heroAmbientGlow {
+    opacity: .28;
+    will-change: auto;
+  }
+
+  .homePage :global(.button),
+  .homePage :global(.button)::after,
+  .homePage :global([data-home-dish-card]) {
+    transition: none;
+    will-change: auto;
+  }
+}

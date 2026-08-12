@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "source": "WhatsApp Image 2026-08-08 at 8.12.49 PM (8).jpeg",
+      "slug": "paya",
+      "dish": "Paya",
+      "section": "karachi-classics",
+      "alt": "Paya served in a white bowl with a slow-cooked lamb shank and coriander",
+      "position": "50% 52%"
+    },
+    {
+      "source": "WhatsApp Image 2026-08-08 at 8.12.49 PM (14).jpeg",
+      "slug": "chicken-karahi",
+      "dish": "Chicken Karahi",
+      "section": "karachi-classics",
+      "alt": "Chicken Karahi in a black karahi with green chilli, ginger and coriander",
+      "position": "50% 52%"
+    },
+    {
+      "source": "WhatsApp Image 2026-08-08 at 8.12.50 PM (6).jpeg",
+      "slug": "qeema-masala",
+      "dish": "Qeema Masala",
+      "section": "karachi-classics",
+      "alt": "Qeema Masala served in a white bowl with potato and a spiced oil finish",
+      "position": "50% 50%"
+    },
+    {
+      "source": "WhatsApp Image 2026-08-08 at 8.12.49 PM (12).jpeg",
+      "slug": "nawabi-yakhni-pulao",
+      "dish": "Nawabi Yakhni Pulao",
+      "section": "rice",
+      "alt": "Nawabi Yakhni Pulao with long-grain rice, meat and crisp fried onions",
+      "position": "50% 48%"
+    },
+    {
+      "source": "WhatsApp Image 2026-08-08 at 8.12.49 PM (4).jpeg",
+      "slug": "kebabs",
+      "dish": "Kebabs",
+      "section": "grills",
+      "alt": "Three grilled kebabs served with cucumber, red onion, tomato and lemon",
+      "position": "50% 50%"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "generatedAt": "2026-08-10T23:34:45.598027+00:00",
+  "processor": "Pillow 12.2.0",
+  "colourSpace": "sRGB",
+  "maxWidth": 1600,
+  "assets": [
+    {
+      "source": "WhatsApp Image 2026-08-08 at 8.12.49 PM (8).jpeg",
+      "slug": "paya",
+      "dish": "Paya",
+      "section": "karachi-classics",
+      "alt": "Paya served in a white bowl with a slow-cooked lamb shank and coriander",
+      "position": "50% 52%",
+      "sourceSha256": "67843d9932a1b93a3fc7ca214c33261d8b42e11ffc8736edca2ce377699b5abc",
+      "sourceBytes": 201359,
+      "sourceDimensions": [
+        2048,
+        1206
+      ],
+      "sourceMode": "RGB",
+      "sourceFrames": 1,
+      "outputDimensions": [
+        1600,
+        942
+      ],
+      "outputs": {
+        "webp": {
+          "path": "/assets/food-photography/paya.webp",
+          "bytes": 92592,
+          "sha256": "e6dcc227f93bee32e8bee7935bd19664c78eeaac324278b16bd0aaa87d38f867"
+        },
+        "avif": {
+          "path": "/assets/food-photography/paya.avif",
+          "bytes": 70848,
+          "sha256": "1e4efb8f7d9231ac36eca3d8595cda47af09440d41e8db412fc5ce225bc24457"
+        }
+      }
+    },
+    {
+      "source": "WhatsApp Image 2026-08-08 at 8.12.49 PM (14).jpeg",
+      "slug": "chicken-karahi",
+      "dish": "Chicken Karahi",
+      "section": "karachi-classics",
+      "alt": "Chicken Karahi in a black karahi with green chilli, ginger and coriander",
+      "position": "50% 52%",
+      "sourceSha256": "f6e1af9345ccff29e2d5091a7d6aacad2d5ba5237f7bbacb77c9f0e1273dfc1e",
+      "sourceBytes": 90177,
+      "sourceDimensions": [
+        734,
+        440
+      ],
+      "sourceMode": "RGB",
+      "sourceFrames": 1,
+      "outputDimensions": [
+        734,
+        440
+      ],
+      "outputs": {
+        "webp": {
+          "path": "/assets/food-photography/chicken-karahi.webp",
+          "bytes": 72328,
+          "sha256": "918724814753d9ab7bd5e77106a3ded5bb6cf08dbf1b3d9d8bc089dbbaefdc3a"
+        },
+        "avif": {
+          "path": "/assets/food-photography/chicken-karahi.avif",
+          "bytes": 48813,
+          "sha256": "4532be6087386e1963a12753f1d0dc4864ddea5a52dd7542fe43e909de6bdb03"
+        }
+      }
+    },
+    {
+      "source": "WhatsApp Image 2026-08-08 at 8.12.50 PM (6).jpeg",
+      "slug": "qeema-masala",
+      "dish": "Qeema Masala",
+      "section": "karachi-classics",
+      "alt": "Qeema Masala served in a white bowl with potato and a spiced oil finish",
+      "position": "50% 50%",
+      "sourceSha256": "60de01946b8666f5559df143b95c7e60fa98aa0704e5e51ac869558974075837",
+      "sourceBytes": 59059,
+      "sourceDimensions": [
+        540,
+        351
+      ],
+      "sourceMode": "RGB",
+      "sourceFrames": 1,
+      "outputDimensions": [
+        540,
+        351
+      ],
+      "outputs": {
+        "webp": {
+          "path": "/assets/food-photography/qeema-masala.webp",
+          "bytes": 46280,
+          "sha256": "efd91d0ac491af412d02fce61cc17482022dcf977da16ee98bbee86e5be93af8"
+        },
+        "avif": {
+          "path": "/assets/food-photography/qeema-masala.avif",
+          "bytes": 30306,
+          "sha256": "7bc8b77e29a0d76465299b44a9d9d9dbd600e1b5ff079ecc12205a198b22e3b9"
+        }
+      }
+    },
+    {
+      "source": "WhatsApp Image 2026-08-08 at 8.12.49 PM (12).jpeg",
+      "slug": "nawabi-yakhni-pulao",
+      "dish": "Nawabi Yakhni Pulao",
+      "section": "rice",
+      "alt": "Nawabi Yakhni Pulao with long-grain rice, meat and crisp fried onions",
+      "position": "50% 48%",
+      "sourceSha256": "45b58020cd80282372d54342ccb1fe9cd1a4d17b0da940d7dbc7925d3ea9febd",
+      "sourceBytes": 74823,
+      "sourceDimensions": [
+        703,
+        412
+      ],
+      "sourceMode": "RGB",
+      "sourceFrames": 1,
+      "outputDimensions": [
+        703,
+        412
+      ],
+      "outputs": {
+        "webp": {
+          "path": "/assets/food-photography/nawabi-yakhni-pulao.webp",
+          "bytes": 58478,
+          "sha256": "5bba3a79f54b2c212e956252ac737d171f618205229d26afe5720433125d9394"
+        },
+        "avif": {
+          "path": "/assets/food-photography/nawabi-yakhni-pulao.avif",
+          "bytes": 39265,
+          "sha256": "00ed34b7f33e27e416fc90378864ad86124ddf6a925e9eac1ca0f59728b41f28"
+        }
+      }
+    },
+    {
+      "source": "WhatsApp Image 2026-08-08 at 8.12.49 PM (4).jpeg",
+      "slug": "kebabs",
+      "dish": "Kebabs",
+      "section": "grills",
+      "alt": "Three grilled kebabs served with cucumber, red onion, tomato and lemon",
+      "position": "50% 50%",
+      "sourceSha256": "319d97c45fd07338ff7112cce30f61d2cfbc9935ced79cc24e3c3731b7120aa0",
+      "sourceBytes": 62636,
+      "sourceDimensions": [
+        725,
+        372
+      ],
+      "sourceMode": "RGB",
+      "sourceFrames": 1,
+      "outputDimensions": [
+        725,
+        372
+      ],
+      "outputs": {
+        "webp": {
+          "path": "/assets/food-photography/kebabs.webp",
+          "bytes": 47382,
+          "sha256": "8eb67db3b49ffdf94d00274510468170e1507abad494b99191a92c5ae41f599d"
+        },
+        "avif": {
+          "path": "/assets/food-photography/kebabs.avif",
+          "bytes": 32599,
+          "sha256": "3ad1ad20101640798d38a1ff0aac6d0c17a71f3c224de9e3419067800975c242"
+        }
+      }
+    }
+  ]
+}

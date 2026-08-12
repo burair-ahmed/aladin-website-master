@@ -1,0 +1,105 @@
+.page {
+  overflow: clip;
+  background: #f2e8d7;
+}
+
+.section {
+  padding: clamp(4.25rem, 7vw, 7rem) 0;
+}
+
+.paper {
+  background: #fffaf0;
+}
+
+.conceptGrid {
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+}
+
+.copy {
+  max-width: 44rem;
+}
+
+.copy > p:not(:global(.eyebrow)) {
+  max-width: 64ch;
+  font-size: 1.04rem;
+  line-height: 1.76;
+}
+
+.media :global(.image-frame) {
+  min-height: clamp(430px, 51vw, 620px);
+}
+
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  margin-top: 2.75rem;
+  background: rgba(76, 51, 37, 0.18);
+  border: 1px solid rgba(76, 51, 37, 0.18);
+}
+
+.pillar {
+  height: 100%;
+  min-height: 15rem;
+  padding: clamp(1.35rem, 2.6vw, 2rem);
+  background: #f8efdf;
+}
+
+.pillar h3 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+  line-height: 1.1;
+}
+
+.pillar p {
+  margin: 0;
+  color: #604d40;
+}
+
+.darkSection {
+  background:
+    radial-gradient(circle at 12% 22%, rgba(187, 138, 76, 0.16), transparent 25rem),
+    #2c201a;
+  color: #fff7e8;
+}
+
+.darkSection :global(.lede) {
+  color: #decfbd;
+}
+
+.conceptStatus {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2rem;
+  align-items: end;
+}
+
+@media (max-width: 960px) {
+  .pillars {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 759px) {
+  .page :global(.hero-small .display) {
+    font-size: clamp(2.6rem, 12vw, 3.7rem);
+  }
+
+  .conceptGrid,
+  .pillars,
+  .conceptStatus {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 4rem 0;
+  }
+
+  .pillar {
+    min-height: auto;
+  }
+
+  .media :global(.image-frame) {
+    min-height: 360px;
+  }
+}

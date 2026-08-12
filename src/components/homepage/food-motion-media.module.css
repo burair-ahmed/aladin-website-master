@@ -1,0 +1,93 @@
+.root {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.picture,
+.image,
+.video {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.picture {
+  will-change: transform;
+}
+
+.image,
+.video {
+  object-fit: cover;
+  object-position: var(--food-position-mobile, center);
+}
+
+.steamLayer {
+  position: absolute;
+  right: 6%;
+  bottom: 16%;
+  z-index: 1;
+  width: 30%;
+  height: 54%;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.steam {
+  position: absolute;
+  bottom: 0;
+  width: 22%;
+  height: 62%;
+  border-radius: 999px;
+  background: linear-gradient(to top, transparent, rgba(255, 245, 225, .58), transparent);
+  filter: blur(11px);
+  opacity: 0;
+  transform-origin: bottom center;
+}
+
+.steamOne { left: 16%; }
+.steamTwo { left: 43%; height: 76%; }
+.steamThree { left: 68%; height: 56%; }
+
+.hint .steamLayer {
+  right: 24%;
+  bottom: 20%;
+  width: 52%;
+  height: 46%;
+}
+
+.hint .steam {
+  left: 42%;
+  width: 18%;
+  background: linear-gradient(to top, transparent, rgba(255, 245, 225, .38), transparent);
+  filter: blur(10px);
+}
+
+@media (min-width: 641px) {
+  .image,
+  .video {
+    object-position: var(--food-position-desktop, center);
+  }
+}
+
+@media (max-width: 640px) {
+  .hero .steamLayer {
+    right: 5%;
+    top: 6%;
+    bottom: auto;
+    width: 36%;
+    height: 26%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .picture {
+    will-change: auto;
+  }
+
+  .steamLayer {
+    display: none;
+  }
+}
